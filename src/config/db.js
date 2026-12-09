@@ -4,7 +4,7 @@ dotenv.config()
 export const dbConfig = {
     host: process.env.DB_HOST || "localhost",
     user: process.env.DB_USER || "admin-bot",
-    password: process.env.DB_PASSWORD || "***REMOVIDO***",
+    password: process.env.DB_PASSWORD || "",
     database: process.env.DB_NAME || "whatsapp-scheduler",
 }
 
